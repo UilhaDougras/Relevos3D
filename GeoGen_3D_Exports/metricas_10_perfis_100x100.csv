@@ -1,0 +1,11 @@
+ID;Perfil Geológico;Análogo Real;Z_min (u.a.);Z_max (u.a.);Amplitude ΔH_3D;Média (Z̄);Variância (S²);Desvio Padrão (S);Assimetria (Sk);Curtose (K);Moran I (Rook);Integral Hipsométrica (HI);Rugosidade Norm. (σ_norm);Área Nível Zero / Mar (%)
+1;1. O Desfiladeiro;Grand Canyon, EUA;-4,9597;0,6133;5,5731;-1,8494;1,8025;1,3426;-0,0396;1,8876;0,9874;0,5581;0,2409;89,55
+2;2. O Continente Gelado;Montes Urais / Alpes;0,1579;3,3352;3,1773;2,0298;0,7145;0,8453;-0,4492;1,9203;0,9789;0,5891;0,266;0,0
+3;3. O Vale Isolado;Bacia Endorreica / Valle Grande;0,1695;7,47;7,3005;2,7183;2,3984;1,5487;0,4466;2,5843;0,9799;0,3491;0,2121;0,0
+4;4. O Arquipélago;Arquipélago da Polinésia;0,0;1,0322;1,0322;0,0752;0,034;0,1843;3,0271;12,1749;0,9952;0,0729;0,1785;67,75
+5;5. As Terras Ermas;Deserto de Mojave, EUA;0,2176;0,9456;0,728;0,5281;0,0207;0,1438;0,1944;2,2897;0,9944;0,4265;0,1976;0,0
+6;6. A Cratera de Impacto;Cratera de Barringer, EUA;-2,6211;1,0141;3,6352;0,0735;0,1612;0,4016;-3,1526;19,2703;0,9971;0,7412;0,1105;5,82
+7;7. Os Fiordes;Fiordes da Noruega / Sognefjord;-0,405;4,7404;5,1454;2,5009;0,7362;0,858;-0,1773;2,8595;0,9931;0,5647;0,1668;0,31
+8;8. A Fronteira Natural;Cordilheira dos Andes Centrais;0,04;6,0872;6,0472;1,6824;3,0973;1,7599;1,2136;3,1041;0,999;0,2716;0,291;0,0
+9;9. Os Grandes Platôs;Chapada Diamantina, Brasil;0,0362;1,8844;1,8482;1,5746;0,2037;0,4513;-1,7531;5,0263;0,9659;0,8324;0,2442;0,0
+10;10. A Zona de Falhas;Zona de Rifte da Islândia;-0,7947;1,5082;2,3028;0,2595;0,1235;0,3514;-0,0545;2,7849;0,9414;0,4578;0,1526;23,62
